@@ -1,0 +1,8 @@
+int main() {
+    int x1, y2;
+    double sum_total = 10.5;
+    if (x1 > 5) {
+        sum_total = sum_total + y2;
+    }
+    return 0;
+}
